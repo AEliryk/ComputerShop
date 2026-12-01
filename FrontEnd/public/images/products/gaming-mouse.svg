@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bgGlowM" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#192107" />
+      <stop offset="55%" stop-color="#0d0d0d" />
+      <stop offset="100%" stop-color="#070707" />
+    </radialGradient>
+    <linearGradient id="mouseBody" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#2b2e31" />
+      <stop offset="45%" stop-color="#18191b" />
+      <stop offset="100%" stop-color="#0b0c0d" />
+    </linearGradient>
+    <linearGradient id="mouseRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d1fe17" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#d1fe17" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#d1fe17" stop-opacity="0.6" />
+    </linearGradient>
+    <filter id="glowM" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgGlowM)" />
+
+  <!-- Floor shadow -->
+  <ellipse cx="400" cy="465" rx="180" ry="34" fill="#000000" opacity="0.8" />
+
+  <!-- Tilted wireless esports mouse -->
+  <g transform="translate(400, 295) rotate(-18)">
+    <!-- Subtle outer rim glow -->
+    <path d="M -88,-40 C -92,-130 -48,-175 0,-175 C 48,-175 92,-130 88,-40 L 84,75 C 80,145 45,175 0,175 C -45,175 -80,145 -84,75 Z"
+      fill="none" stroke="#d1fe17" stroke-width="2" opacity="0.35" filter="url(#glowM)" />
+
+    <!-- Main shell -->
+    <path d="M -88,-40 C -92,-130 -48,-175 0,-175 C 48,-175 92,-130 88,-40 L 84,75 C 80,145 45,175 0,175 C -45,175 -80,145 -84,75 Z"
+      fill="url(#mouseBody)" stroke="url(#mouseRim)" stroke-width="2.5" />
+
+    <!-- Left/right button split -->
+    <path d="M -84,-45 Q 0,-36 84,-45" fill="none" stroke="#090909" stroke-width="3" />
+    <line x1="0" y1="-174" x2="0" y2="-40" stroke="#090909" stroke-width="3" />
+
+    <!-- Side buttons -->
+    <rect x="-92" y="-32" width="6" height="30" rx="3" fill="#2e3236" stroke="#d1fe17" stroke-opacity="0.5" stroke-width="1" />
+    <rect x="-92" y="6"   width="6" height="28" rx="3" fill="#2e3236" stroke="#d1fe17" stroke-opacity="0.5" stroke-width="1" />
+
+    <!-- Scroll wheel -->
+    <rect x="-9" y="-135" width="18" height="44" rx="9" fill="#0c0d0e" stroke="#d1fe17" stroke-width="1.8" />
+    <line x1="-6" y1="-124" x2="6" y2="-124" stroke="#d1fe17" stroke-width="1.5" opacity="0.7" />
+    <line x1="-6" y1="-116" x2="6" y2="-116" stroke="#d1fe17" stroke-width="1.5" opacity="0.7" />
+    <line x1="-6" y1="-108" x2="6" y2="-108" stroke="#d1fe17" stroke-width="1.5" opacity="0.7" />
+    <line x1="-6" y1="-100" x2="6" y2="-100" stroke="#d1fe17" stroke-width="1.5" opacity="0.7" />
+
+    <!-- DPI LED dot -->
+    <circle cx="0" cy="-64" r="3.5" fill="#d1fe17" />
+
+    <!-- Subtle rear palm emblem -->
+    <circle cx="0" cy="78" r="18" fill="none" stroke="#d1fe17" stroke-width="1.5" opacity="0.35" />
+    <circle cx="0" cy="78" r="6"  fill="#d1fe17" opacity="0.25" />
+  </g>
+</svg>
